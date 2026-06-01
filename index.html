@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Blade — Премиальный Барбершоп</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <nav style="position: fixed; top: 0; width: 100%; z-index: 50; background: rgba(0,0,0,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(212,175,55,0.2);">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <i data-lucide="crown" style="color:#D4AF37;width:28px;height:28px;"></i>
+                    <a href="#" class="text-2xl font-bold" style="color:#D4AF37;">Black Blade</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-white hover:text-yellow-500 transition">Услуги</a>
+                    <a href="#advantages" class="text-white hover:text-yellow-500 transition">Преимущества</a>
+                    <a href="#reviews" class="text-white hover:text-yellow-500 transition">Отзывы</a>
+                    <a href="#contacts" class="text-white hover:text-yellow-500 transition">Контакты</a>
+                    <a href="#contacts" class="px-6 py-2 rounded-lg font-semibold transition" style="background:#D4AF37;color:#000;">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section style="background-image: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwxfHxiYXJiZXJzaG9wfGVufDB8fHx8MTc4MDI0MjcxOHww&ixlib=rb-4.1.0&q=80&w=1080'); background-size: cover; background-position: center; background-attachment: fixed; min-height: 100vh; display: flex; align-items: center; justify-content: center;">
+        <div style="background: rgba(0,0,0,0.65); width: 100%; min-height: 100vh; display: flex; align-items: center; justify-content: center;">
+            <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+                <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">Твой Стиль.<br>Наш Уровень.<br><span style="color:#D4AF37;">Black Blade</span></h1>
+                <p class="text-xl md:text-2xl text-gray-200 mb-10 max-w-3xl mx-auto">Премиальные стрижки от 3000 рублей. Онлайн-запись за 2 минуты. Для тех, кто ценит качество и атмосферу.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#contacts" class="px-10 py-4 rounded-lg font-bold text-lg transition transform hover:scale-105" style="background:#D4AF37;color:#000;">Записаться онлайн</a>
+                    <a href="#services" class="px-10 py-4 rounded-lg font-bold text-lg border-2 border-white text-white hover:bg-white hover:text-black transition">Наши услуги</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background-image: url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwyfHxiYXJiZXJzaG9wfGVufDB8fHx8MTc4MDI0MjcxOXww&ixlib=rb-4.1.0&q=80&w=1080'); background-size: cover; background-position: center; background-attachment: fixed;" data-aos="fade-up">
+        <div style="background: rgba(0,0,0,0.75); padding: 96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Наши Услуги</h2>
+                    <p class="text-xl text-gray-300">Мастерство в каждой детали</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="100">
+                        <i data-lucide="scissors" style="color:#D4AF37;width:48px;height:48px;margin-bottom:16px;"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Мужская Стрижка</h3>
+                        <p class="text-gray-300 mb-4">Классические и современные стрижки от опытных барберов. Консультация по форме лица и типу волос.</p>
+                        <p class="text-2xl font-bold" style="color:#D4AF37;">от 3000₽</p>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="200">
+                        <i data-lucide="sparkles" style="color:#D4AF37;width:48px;height:48px;margin-bottom:16px;"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Королевское Бритьё</h3>
+                        <p class="text-gray-300 mb-4">Традиционное бритьё опасной бритвой с горячими полотенцами и премиум-косметикой.</p>
+                        <p class="text-2xl font-bold" style="color:#D4AF37;">от 2500₽</p>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="300">
+                        <i data-lucide="award" style="color:#D4AF37;width:48px;height:48px;margin-bottom:16px;"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Уход за Бородой</h3>
+                        <p class="text-gray-300 mb-4">Моделирование, тримминг, укладка бороды и усов. Подбор средств для домашнего ухода.</p>
+                        <p class="text-2xl font-bold" style="color:#D4AF37;">от 2000₽</p>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="100">
+                        <i data-lucide="crown" style="color:#D4AF37;width:48px;height:48px;margin-bottom:16px;"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">VIP Комплекс</h3>
+                        <p class="text-gray-300 mb-4">Стрижка, бритьё, уход за бородой, массаж головы. Премиальный сервис с виски или кофе.</p>
+                        <p class="text-2xl font-bold" style="color:#D4AF37;">от 6500₽</p>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="200">
+                        <i data-lucide="zap" style="color:#D4AF37;width:48px;height:48px;margin-bottom:16px;"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Камуфляж Седины</h3>
+                        <p class="text-gray-300 mb-4">Профессиональное окрашивание для маскировки седых волос. Натуральный результат.</p>
+                        <p class="text-2xl font-bold" style="color:#D4AF37;">от 1800₽</p>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="300">
+                        <i data-lucide="trending-up" style="color:#D4AF37;width:48px;height:48px;margin-bottom:16px;"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Детская Стрижка</h3>
+                        <p class="text-gray-300 mb-4">Комфортная атмосфера для юных джентльменов. Стрижки для мальчиков до 12 лет.</p>
+                        <p class="text-2xl font-bold" style="color:#D4AF37;">от 1500₽</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" style="background-image: url('https://images.unsplash.com/photo-1557264322-b44d383a2906?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwxfHxkYXJrJTIwdGV4dHVyZSUyMGFic3RyYWN0fGVufDB8fHx8MTc4MDI0NjE1OHww&ixlib=rb-4.1.0&q=80&w=1080'); background-size: cover; background-position: center; background-attachment: fixed;" data-aos="fade-up">
+        <div style="background: rgba(0,0,0,0.75); padding: 96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Почему Black Blade?</h2>
+                    <p class="text-xl text-gray-300">Преимущества премиального сервиса</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="users" style="color:#D4AF37;width:64px;height:64px;"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Профессиональные Мастера</h3>
+                        <p class="text-gray-300">Барберы с опытом от 5 лет. Регулярное обучение международным техникам. Персональный подход к каждому клиенту.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="shield" style="color:#D4AF37;width:64px;height:64px;"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Премиум Косметика</h3>
+                        <p class="text-gray-300">Используем только сертифицированную профессиональную косметику ведущих мировых брендов. Гипоаллергенные составы.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="calendar" style="color:#D4AF37;width:64px;height:64px;"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Быстрая Запись</h3>
+                        <p class="text-gray-300">Онлайн-бронирование за 2 минуты в удобное время. Напоминание за час до визита. Никаких очередей.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="check-circle" style="color:#D4AF37;width:64px;height:64px;"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Гарантия Качества</h3>
+                        <p class="text-gray-300">Если результат не устроил — бесплатная коррекция в течение 3 дней. Мы уверены в своей работе на 100%.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="star" style="color:#D4AF37;width:64px;height:64px;"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Атмосфера</h3>
+                        <p class="text-gray-300">Стильный интерьер в лучших традициях классических барбершопов. Комплимент от заведения: виски, кофе, чай.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="clock" style="color:#D4AF37;width:64px;height:64px;"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Удобный График</h3>
+                        <p class="text-gray-300">Работаем ежедневно с 10:00 до 22:00. Без выходных и праздников. Запись в выходные и вечернее время.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" style="background-image: url('https://images.unsplash.com/photo-1541194577687-8c63bf9e7ee3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwxfHxkYXJrJTIwaW50ZXJpb3IlMjBhdG1vc3BoZXJlfGVufDB8fHx8MTc4MDI0NjE1OHww&ixlib=rb-4.1.0&q=80&w=1080'); background-size: cover; background-position: center; background-attachment: fixed;" data-aos="fade-up">
+        <div style="background: rgba(0,0,0,0.75); padding: 96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Отзывы Клиентов</h2>
+                    <p class="text-xl text-gray-300">Что говорят о нас наши гости</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwxfHxtYW4lMjBwb3J0cmFpdCUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3ODAyNDYxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #D4AF37;margin-right:16px;">
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Алексей Громов</h4>
+                                <p class="text-gray-400 text-sm">Предприниматель</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-4">Хожу в Black Blade уже полгода. Уровень сервиса на высоте — от записи до финального результата. Мастера действительно профессионалы, всегда учитывают пожелания. Атмосфера располагает, можно расслабиться после рабочего дня.</p>
+                        <div class="flex gap-1">
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                        </div>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1543132220-3ec99c6094dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwyfHxtYW4lMjBwb3J0cmFpdCUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3ODAyNDYxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #D4AF37;margin-right:16px;">
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Дмитрий Соколов</h4>
+                                <p class="text-gray-400 text-sm">IT-специалист</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-4">Наконец нашёл своё место! Онлайн-запись реально работает — никаких очередей. Брал VIP комплекс: стрижка, бритьё, массаж головы. За 1,5 часа полностью перезагрузился. Виски в подарок — отличная деталь. Цена соответствует качеству.</p>
+                        <div class="flex gap-1">
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                        </div>
+                    </div>
+                    <div class="p-8 rounded-2xl" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1590873803005-539ede4d828a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwzfHxtYW4lMjBwb3J0cmFpdCUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3ODAyNDYxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #D4AF37;margin-right:16px;">
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Максим Кузнецов</h4>
+                                <p class="text-gray-400 text-sm">Маркетолог</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-4">Королевское бритьё — это что-то невероятное! Опасная бритва, горячие полотенца, массаж лица — ощущения как в старом добром барбершопе. Мастер всё объяснил, посоветовал уход. Теперь привожу сюда друзей. Однозначно рекомендую!</p>
+                        <div class="flex gap-1">
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                            <i data-lucide="star" style="fill:#F59E0B;color:#F59E0B;width:16px;height:16px;display:inline-block;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" style="background-image: url('https://images.unsplash.com/photo-1647140655214-e4a2d914971f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjU3Njd8MHwxfHNlYXJjaHwzfHxiYXJiZXJzaG9wfGVufDB8fHx8MTc4MDI0NjE1OHww&ixlib=rb-4.1.0&q=80&w=1080'); background-size: cover; background-position: center; background-attachment: fixed;" data-aos="fade-up">
+        <div style="background: rgba(0,0,0,0.75); padding: 96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Контакты и Запись</h2>
+                    <p class="text-xl text-gray-300">Свяжитесь с нами удобным способом</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-8">Наши контакты</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i data-lucide="phone" style="color:#D4AF37;width:24px;height:24px;margin-right:16px;margin-top:4px;"></i>
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Телефон</p>
+                                    <a href="tel:+77771234567" class="text-white text-lg font-semibold hover:text-yellow-500 transition">+7 777 123 45 67</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="instagram" style="color:#D4AF37;width:24px;height:24px;margin-right:16px;margin-top:4px;"></i>
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Instagram</p>
+                                    <a href="https://instagram.com/blackblade_alm" target="_blank" class="text-white text-lg font-semibold hover:text-yellow-500 transition">@blackblade_alm</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="clock" style="color:#D4AF37;width:24px;height:24px;margin-right:16px;margin-top:4px;"></i>
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Режим работы</p>
+                                    <p class="text-white text-lg font-semibold">Ежедневно: 10:00 — 22:00</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" style="color:#D4AF37;width:24px;height:24px;margin-right:16px;margin-top:4px;"></i>
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Адрес</p>
+                                    <p class="text-white text-lg font-semibold">Алматы, ул. Абая, 150</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-10 p-6 rounded-xl" style="background:rgba(212,175,55,0.1);border:1px solid rgba(212,175,55,0.3);">
+                            <div class="flex items-center mb-3">
+                                <i data-lucide="thumbs-up" style="color:#D4AF37;width:28px;height:28px;margin-right:12px;"></i>
+                                <h4 class="text-xl font-bold text-white">Первый визит со скидкой</h4>
+                            </div>
+                            <p class="text-gray-300">Новым клиентам скидка 15% на любую услугу. Укажите промокод BLADE2024 при записи.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-8">Записаться онлайн</h3>
+                        <form class="space-y-6">
+                            <div>
+                                <label class="block text-white font-medium mb-2">Ваше имя</label>
+                                <input type="text" placeholder="Введите ваше имя" class="w-full px-4 py-3 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 transition" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);focus:ring-color:#D4AF37;">
+                            </div>
+                            <div>
+                                <label class="block text-white font-medium mb-2">Телефон</label>
+                                <input type="tel" placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 transition" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);focus:ring-color:#D4AF37;">
+                            </div>
+                            <div>
+                                <label class="block text-white font-medium mb-2">Услуга</label>
+                                <select class="w-full px-4 py-3 rounded-lg text-white focus:outline-none focus:ring-2 transition" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);focus:ring-color:#D4AF37;">
+                                    <option style="background:#1a1a1a;">Мужская стрижка</option>
+                                    <option style="background:#1a1a1a;">Королевское бритьё</option>
+                                    <option style="background:#1a1a1a;">Уход за бородой</option>
+                                    <option style="background:#1a1a1a;">VIP Комплекс</option>
+                                    <option style="background:#1a1a1a;">Камуфляж седины</option>
+                                    <option style="background:#1a1a1a;">Детская стрижка</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-white font-medium mb-2">Дата и время</label>
+                                <input type="datetime-local" class="w-full px-4 py-3 rounded-lg text-white focus:outline-none focus:ring-2 transition" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);focus:ring-color:#D4AF37;">
+                            </div>
+                            <div>
+                                <label class="block text-white font-medium mb-2">Комментарий</label>
+                                <textarea rows="3" placeholder="Дополнительные пожелания" class="w-full px-4 py-3 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 transition resize-none" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);focus:ring-color:#D4AF37;"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 rounded-lg font-bold text-lg transition transform hover:scale-105" style="background:#D4AF37;color:#000;">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background:#000;border-top:1px solid rgba(212,175,55,0.2);">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i data-lucide="crown" style="color:#D4AF37;width:28px;height:28px;"></i>
+                        <h3 class="text-2xl font-bold" style="color:#D4AF37;">Black Blade</h3>
+                    </div>
+                    <p class="text-gray-400">Премиальный барбершоп для настоящих мужчин. Стиль, качество, атмосфера.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Навигация</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-yellow-500 transition">Услуги</a></li>
+                        <li><a href="#advantages" class="text-gray-400 hover:text-yellow-500 transition">Преимущества</a></li>
+                        <li><a href="#reviews" class="text-gray-400 hover:text-yellow-500 transition">Отзывы</a></li>
+                        <li><a href="#contacts" class="text-gray-400 hover:text-yellow-500 transition">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Контакты</h4>
+                    <ul class="space-y-2">
+                        <li><a href="tel:+77771234567" class="text-gray-400 hover:text-yellow-500 transition">+7 777 123 45 67</a></li>
+                        <li><a href="https://instagram.com/blackblade_alm" target="_blank" class="text-gray-400 hover:text-yellow-500 transition">@blackblade_alm</a></li>
+                        <li class="text-gray-400">Ежедневно: 10:00 — 22:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-500">&copy; 2024 Black Blade. Все права защищены. Премиальный барбершоп Алматы.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>AOS.init({ duration: 900, once: true, easing: 'ease-out-cubic' }); lucide.createIcons();</script>
+</body>
+</html>
